@@ -3,7 +3,7 @@
 #include <string.h>
 #include <ctype.h>
 #include <math.h>
-#include "calculadora.h"
+#include "expressao.h"
 
 #ifndef M_PI
 #define M_PI 3.14159265358979323846
